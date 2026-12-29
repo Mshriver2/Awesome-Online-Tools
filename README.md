@@ -2,6 +2,7 @@
 
 ## Image Utilities
 [LobbyClip photo layout](https://www.lobbyclip.com/) - Free two-photo layout preview and PNG download without signup; separate AI video generation is paid.
+
 [SpriteCow](http://www.spritecow.com/) - Sprite Cow helps you get the background-position, width and height of sprites within a spritesheet as a nice bit of copyable css.
 
 [PNG to JGP](https://formatswap.com/png2jpg/) - A powerful easy to use Png to Jpg image converter.
